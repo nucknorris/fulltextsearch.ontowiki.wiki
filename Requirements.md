@@ -20,18 +20,3 @@ __versioning: old data remains the same while new data is index (old entries wil
 * after bulk import 
 * after import of dumps
 * after rollback
-
-# Doku 
-* API description 
-* JavaDoc
-* Installation guide 
-	* elaticsearch 
-		* specific config (elasticsearch.yml)
-	* rdfindexer 
-		* update properties
-		* build war --> tip for deployment
-		* execute
-	
-## !!!???!!! Metadata
-* add graphUri to entry to get the origin of the resource (knowledge base) 
-* index of resource for single graphs(objectType)  and index resource merged (all graphs / indexName==objectType) --> count of written resources is count of all requested __ graphs + 1 __
